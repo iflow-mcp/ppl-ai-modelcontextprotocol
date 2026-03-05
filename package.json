@@ -1,5 +1,5 @@
 {
-  "name": "@perplexity-ai/mcp-server",
+  "name": "@iflow-mcp/perplexity-ai-mcp-server",
   "version": "0.8.3",
   "mcpName": "ai.perplexity/mcp-server",
   "description": "Real-time web search, reasoning, and research through Perplexity's API",
@@ -25,7 +25,7 @@
   "type": "module",
   "main": "dist/index.js",
   "bin": {
-    "perplexity-mcp": "dist/index.js"
+    "iflow-mcp-perplexity-ai-mcp-server": "dist/index.js"
   },
   "files": [
     "dist/*.js",
